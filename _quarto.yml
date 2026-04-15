@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "My Math Blog"           # Change this to your blog's name
+  navbar:
+    right:
+      - about.qmd
+      - icon: rss
+        href: index.xml
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    html-math-method: katex       # This enables LaTeX!
+
+freeze: auto
+
+
+
+
+
